@@ -1,0 +1,13 @@
+pandas
+numpy
+seaborn
+matplotlib
+scikit-learn
+qiskit
+qiskit-aer
+pydantic
+python-dotenv
+rich
+pytest
+black
+ruff
